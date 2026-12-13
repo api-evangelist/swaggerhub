@@ -72,7 +72,7 @@ SwaggerHub is SmartBear's enterprise collaborative API design and documentation 
 
 Everything profiled for SwaggerHub is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/swaggerhub/](https://apis.io/providers/swaggerhub/)** — or go straight to one of the APIs or properties below.
 
-### APIs (10)
+### APIs (12)
 
 - [SwaggerHub Domains API](https://apis.io/apis/swaggerhub/swaggerhub-domains-api/) — Manage shared component domains
 - [SwaggerHub Integrations API](https://apis.io/apis/swaggerhub/swaggerhub-integrations-api/) — Configure and trigger CI/CD integrations
@@ -84,28 +84,55 @@ Everything profiled for SwaggerHub is published on APIs.io rather than in this r
 - [SwaggerHub Teams API](https://apis.io/apis/swaggerhub/swaggerhub-teams-api/) — Manage team membership and access
 - [SwaggerHub APIs API](https://apis.io/apis/swaggerhub/swaggerhub-apis-api/) — Manage SwaggerHub API definitions and versions
 - [SwaggerHub Templates API](https://apis.io/apis/swaggerhub/swaggerhub-templates-api/) — The Templates API from SwaggerHub — 14 operation(s) for templates.
+- [SwaggerHub API References API](https://apis.io/apis/swaggerhub/swaggerhub-api-references-api/) — The API References API from SwaggerHub, for api references.
+- [SwaggerHub Notifications API](https://apis.io/apis/swaggerhub/swaggerhub-notifications-api/) — The Notifications API from SwaggerHub, for notifications.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Swaggerhub Webhooks](https://apis.io/asyncapis/swaggerhub/swaggerhub-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Swaggerhub Agentic Access](https://apis.io/agentic-access/swaggerhub/swaggerhub-agentic-access/)
+- [SwaggerHub Agentic Access](https://apis.io/agentic-access/swaggerhub/swaggerhub-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (20)
 
 The data models the API reads and writes.
 
 - [SwaggerHub API Entry](https://apis.io/schemas/swaggerhub/swaggerhub-api-entry/)
+- [ApiSourceControlFileAssociation](https://apis.io/schemas/swaggerhub/swaggerhub-api-source-control-file-association/)
+- [ApisJson](https://apis.io/schemas/swaggerhub/swaggerhub-apis-json/)
+- [ClosableComment](https://apis.io/schemas/swaggerhub/swaggerhub-closable-comment/)
+- [Comment](https://apis.io/schemas/swaggerhub/swaggerhub-comment/)
+- [DirectoryTreeResponse](https://apis.io/schemas/swaggerhub/swaggerhub-directory-tree-response/)
+- [ForkVersion](https://apis.io/schemas/swaggerhub/swaggerhub-fork-version/)
+- [GitHubIntegration](https://apis.io/schemas/swaggerhub/swaggerhub-git-hub-integration/)
+- [Integration](https://apis.io/schemas/swaggerhub/swaggerhub-integration/)
+- [IntegrationConfig](https://apis.io/schemas/swaggerhub/swaggerhub-integration-config/)
+- [MemberInvite](https://apis.io/schemas/swaggerhub/swaggerhub-member-invite/)
+- [NewComment](https://apis.io/schemas/swaggerhub/swaggerhub-new-comment/)
+- [NewProject](https://apis.io/schemas/swaggerhub/swaggerhub-new-project/)
+- [NewTeam](https://apis.io/schemas/swaggerhub/swaggerhub-new-team/)
+- [NewVersion](https://apis.io/schemas/swaggerhub/swaggerhub-new-version/)
+- [OrgMember](https://apis.io/schemas/swaggerhub/swaggerhub-org-member/)
+- [Project](https://apis.io/schemas/swaggerhub/swaggerhub-project/)
+- [Team](https://apis.io/schemas/swaggerhub/swaggerhub-team/)
+- [TemplateWrapper](https://apis.io/schemas/swaggerhub/swaggerhub-template-wrapper/)
+- [VisibilitySettings](https://apis.io/schemas/swaggerhub/swaggerhub-visibility-settings/)
 
 #### JSON Structure (1)
 
 Data models expressed in JSON Structure.
 
-- [Swaggerhub Api Entry Structure](https://apis.io/json-structure/swaggerhub/swaggerhub-api-entry-structure/)
+- [SwaggerHub Api Entry Structure](https://apis.io/json-structure/swaggerhub/swaggerhub-api-entry-structure/)
 
 #### JSON-LD (1)
 
@@ -123,8 +150,8 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Swaggerhub Create Api Example](https://apis.io/examples/swaggerhub/swaggerhub-create-api-example/)
-- [Swaggerhub Search Apis Example](https://apis.io/examples/swaggerhub/swaggerhub-search-apis-example/)
+- [SwaggerHub Create Api Example](https://apis.io/examples/swaggerhub/swaggerhub-create-api-example/)
+- [SwaggerHub Search Apis Example](https://apis.io/examples/swaggerhub/swaggerhub-search-apis-example/)
 
 #### Collections (20)
 
@@ -151,6 +178,12 @@ Postman and Open Collection request collections.
 - [SwaggerHub Registry APIs Standardization API](https://apis.io/collections/swaggerhub/postman-swaggerhub-standardization-api/)
 - [SwaggerHub Registry APIs Teams API](https://apis.io/collections/swaggerhub/postman-swaggerhub-teams-api/)
 
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [SwaggerHub Search Api Certification Overlay](https://apis.io/overlays/swaggerhub/swaggerhub-search-api-certification-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -162,46 +195,87 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Swaggerhub Authentication](https://apis.io/security/swaggerhub/swaggerhub-authentication/)
-- [Swaggerhub Domain Security](https://apis.io/security/swaggerhub/swaggerhub-domain-security/)
+- [SwaggerHub Authentication](https://apis.io/security/swaggerhub/swaggerhub-authentication/)
+- [SwaggerHub Domain Security](https://apis.io/security/swaggerhub/swaggerhub-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Swaggerhub Plans Pricing](https://apis.io/plans/swaggerhub/swaggerhub-plans-pricing/)
+- [SwaggerHub Plans Pricing](https://apis.io/plans/swaggerhub/swaggerhub-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Swaggerhub Rate Limits](https://apis.io/rate-limits/swaggerhub/swaggerhub-rate-limits/)
+- [SwaggerHub Rate Limits](https://apis.io/rate-limits/swaggerhub/swaggerhub-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Swaggerhub Finops](https://apis.io/finops/swaggerhub/swaggerhub-finops/)
+- [SwaggerHub Finops](https://apis.io/finops/swaggerhub/swaggerhub-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
+- [Website](https://swagger.io/tools/swaggerhub/)
 - [Documentation](https://support.smartbear.com/swaggerhub/docs/)
 - [Getting started](https://support.smartbear.com/swaggerhub/docs/en/get-started.html)
 - [Pricing](https://swagger.io/product/pricing/)
 - [Support](https://support.smartbear.com/swaggerhub/)
 - [Blog](https://swagger.io/blog/)
-- [Terms of service](https://app.swaggerhub.com/terms-of-service)
-- [Privacy policy](https://app.swaggerhub.com/eula)
 - [GitHub](https://github.com/swagger-api)
 - [Status](https://status.swaggerhub.com/)
 
 ## API Evangelist rating
 
-**Unrated** — no public website could be reached for this company, so there was almost nothing to measure and nothing a reader could check.
+**Kin Score 48.4** — developing · rubric 0.30.0 · scored 2026-12-05
 
-This is not a score of zero. No rating is published for this company. If that is wrong because something public exists that we missed, say so on this repository or email [info@apievangelist.com](mailto:info@apievangelist.com) and it will be re-run — free, and no justification needed.
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 58.7 |
+| Contract governance | 13.6 |
+| Operational transparency | 26.2 |
+| Developer ergonomics | 69.0 |
+| Access clarity | 34.0 |
+
+**Agent readiness 26.3** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/swaggerhub/](https://apis.io/providers/swaggerhub/).
 
 ## How this profile is made
 
